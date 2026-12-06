@@ -1,3 +1,7 @@
+### 0.18.4
+
+- Update to 0.18.4 [release notes](https://github.com/blakeblackshear/frigate/releases/tag/v0.18.4)
+
 ### 0.18.3
 
 - Update to 0.18.3 [release notes](https://github.com/blakeblackshear/frigate/releases/tag/v0.18.3)
