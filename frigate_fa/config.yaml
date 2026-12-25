@@ -62,11 +62,17 @@ map:
 # release with https://github.com/blakeblackshear/frigate/pull/24236
 backup_exclude:
   - model_cache/jinaai/jina-clip-*
-  - model_cache/facedet/*.onnx
+  - model_cache/facedet/facedet.onnx
+  - model_cache/facedet/arcface.onnx
   - model_cache/facedet/facenet.tflite
-  - model_cache/paddleocr-onnx/*.onnx
-  - model_cache/yolov9_license_plate/*.onnx
+  - model_cache/paddleocr-onnx/detection_v3-large.onnx
+  - model_cache/paddleocr-onnx/detection_v5-small.onnx
+  - model_cache/paddleocr-onnx/classification.onnx
+  - model_cache/paddleocr-onnx/recognition_v4.onnx
+  - model_cache/yolov9_license_plate/yolov9-256-license-plates.onnx
   - model_cache/bird/bird.tflite
   - model_cache/whisper/models--*
-  - model_cache/sherpa-onnx/*.onnx
+  - model_cache/sherpa-onnx/encoder.onnx
+  - model_cache/sherpa-onnx/decoder.onnx
+  - model_cache/sherpa-onnx/joiner.onnx
   - model_cache/openvino/ort
