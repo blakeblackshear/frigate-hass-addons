@@ -70,14 +70,16 @@ map:
   - "addon_config:rw"
   - "homeassistant_config:rw"
   - "ssl"
-# Models Frigate downloads by itself, and downloads again when they are missing
+# Model files Frigate downloads or rebuilds by itself when they are missing
+# TODO: also exclude model_cache/facedet/landmarkdet.yaml once the app ships a Frigate
+# release with https://github.com/blakeblackshear/frigate/pull/24236
 backup_exclude:
   - model_cache/jinaai/jina-clip-*
-  - model_cache/facedet
-  - model_cache/paddleocr-onnx
-  - model_cache/yolov9_license_plate
+  - model_cache/facedet/*.onnx
+  - model_cache/facedet/facenet.tflite
+  - model_cache/paddleocr-onnx/*.onnx
+  - model_cache/yolov9_license_plate/*.onnx
   - model_cache/bird/bird.tflite
-  - model_cache/bird/birdmap.txt
-  - model_cache/whisper
-  - model_cache/sherpa-onnx
+  - model_cache/whisper/models--*
+  - model_cache/sherpa-onnx/*.onnx
   - model_cache/openvino/ort

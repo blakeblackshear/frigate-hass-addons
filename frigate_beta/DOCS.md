@@ -10,7 +10,7 @@ Frigate brings realtime object detection to any camera video feed supported by F
 
 ## Backups
 
-Home Assistant backups skip the models that Frigate downloads by itself (semantic search, face recognition, license plate recognition, bird classification and audio transcription) and OpenVINO's compiled model cache. Frigate fetches them again after a restore, so it needs internet access then. Your custom classification models, Frigate+ models and your own files elsewhere in `model_cache` are still backed up.
+Home Assistant backups skip the large model files that Frigate downloads by itself (semantic search, face recognition, license plate recognition, bird classification and audio transcription) and OpenVINO's compiled model cache. Frigate downloads or rebuilds them after a restore, so it needs internet access then. Everything else in `model_cache`, including your custom classification models and Frigate+ models, is still backed up.
 
 ## Support
 
