@@ -57,3 +57,14 @@ map:
   - "addon_config:rw"
   - "homeassistant_config:rw"
   - "ssl"
+# Models Frigate downloads by itself, and downloads again when they are missing
+backup_exclude:
+  - model_cache/jinaai/jina-clip-*
+  - model_cache/facedet
+  - model_cache/paddleocr-onnx
+  - model_cache/yolov9_license_plate
+  - model_cache/bird/bird.tflite
+  - model_cache/bird/birdmap.txt
+  - model_cache/whisper
+  - model_cache/sherpa-onnx
+  - model_cache/openvino/ort

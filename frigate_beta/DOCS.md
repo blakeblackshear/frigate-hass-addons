@@ -8,6 +8,10 @@ Frigate brings realtime object detection to any camera video feed supported by F
 
 - MQTT: Frigate communicates with Home Assistant via MQTT
 
+## Backups
+
+Home Assistant backups skip the models that Frigate downloads by itself (semantic search, face recognition, license plate recognition, bird classification and audio transcription) and OpenVINO's compiled model cache. Frigate fetches them again after a restore, so it needs internet access then. Your custom classification models, Frigate+ models and your own files elsewhere in `model_cache` are still backed up.
+
 ## Support
 
 Please [open an issue](https://github.com/blakeblackshear/frigate/issues/new/choose) if you need support.
