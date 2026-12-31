@@ -58,6 +58,8 @@ tmpfs: true
 full_access: false
 privileged:
   - PERFMON
+environment:
+  FRIGATE_RUN_AS_ROOT: "true"
 schema:
   plus_api_key: password?
   go2rtc_allow_arbitrary_exec: str?  
