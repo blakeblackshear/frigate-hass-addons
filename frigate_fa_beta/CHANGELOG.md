@@ -1,3 +1,7 @@
+### 0.19.0-beta1
+
+- Update to 0.19.0-beta1 [release notes](https://github.com/blakeblackshear/frigate/releases/tag/v0.19.0-beta1)
+
 ### 0.18.4
 
 - Update to 0.18.4 [release notes](https://github.com/blakeblackshear/frigate/releases/tag/v0.18.4)
