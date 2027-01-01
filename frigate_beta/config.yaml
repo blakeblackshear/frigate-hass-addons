@@ -59,7 +59,9 @@ full_access: false
 privileged:
   - PERFMON
 environment:
-  FRIGATE_RUN_AS_ROOT: "true"
+  FRIGATE_ROOT_SERVICES: "frigate"
+  # the video group on HAOS, for go2rtc access to /dev/video*
+  EXTRA_GROUPS: "28"
 schema:
   plus_api_key: password?
   go2rtc_allow_arbitrary_exec: str?  
