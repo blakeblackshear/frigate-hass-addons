@@ -1,4 +1,4 @@
-FROM ghcr.io/hassio-addons/debian-base:7.8.2
+FROM ghcr.io/hassio-addons/debian-base:9.6.0
 
 # Setup base
 # hadolint ignore=DL3003

@@ -1,3 +1,8 @@
+### 1.7
+
+- Update the base image, which calls the Supervisor over its Unix socket
+- Drop support for `armhf`, `armv7` and `i386`, which the new base image no longer supports
+
 ### 1.6
 
 - Refresh add-on with updated base image and nginx
