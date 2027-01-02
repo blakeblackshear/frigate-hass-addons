@@ -54,6 +54,9 @@ arch:
   - aarch64
 map:
   - "media:rw"
+  - "share:rw"
   - "addon_config:rw"
   - "homeassistant_config:rw"
   - "ssl"
+environment:
+  DXRT_DYNAMIC_IPC_ENDPOINT: /share/dxrt/dxrt_dynamic_ipc.sock
